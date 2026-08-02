@@ -42,6 +42,34 @@ bash automation/rim-score-hourly.sh
 
 **Output:** `~/hallelujah-one/evidence/rim-scores/YYYY-MM-DD-rim-scores.log`
 
+### `backup-knowledge.sh`
+Archives your knowledge vault for safekeeping.
+
+**Run:**
+```bash
+bash automation/backup-knowledge.sh
+```
+
+**Output:** `~/hallelujah-one/backups/knowledge-vault-YYYYMMDD-HHMMSS.tar.gz`
+
+### `compare-models.sh`
+Benchmarks multiple models side-by-side.
+
+**Run:**
+```bash
+bash automation/compare-models.sh
+```
+
+**Output:** Response times and outputs for each installed model.
+
+### `one-click-setup.sh`
+Installs core models and runs the first daily report.
+
+**Run:**
+```bash
+bash automation/one-click-setup.sh
+```
+
 ## Setup
 
 1. Copy `.env.example` to `.env` and update paths/endpoints as needed
